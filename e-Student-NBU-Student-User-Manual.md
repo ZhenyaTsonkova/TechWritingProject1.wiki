@@ -6,7 +6,7 @@ E-Student is a web portal which is part of the New Bulgarian University Integrat
 E-Student contains information about the educational process - grading, schedules, visiting hours, etc. Here NBU students can also register, enroll and pay for semester.
 In this section provide the details related to your conceptual conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or a video files to explain the details.
 
-# Task 1
+# Task 1 - Checking Grades
 ## Summary
 We are going to describe how a NBU student can check his/her grades on all the courses s/he is enrolled in.
 
@@ -24,7 +24,7 @@ You will be transferred to a web page with all the courses you have enrolled in 
 [НБУ Текущо оценяване](https://student.nbu.bg/rating/Ratings.aspx)
 
 
-# Task 2
+# Task 2 - Checking Individual Schedule
 ## Summary
 We are going to describe how a NBU student can check his/her individual schedule according to the courses s/he enrolled in.
 
@@ -41,7 +41,7 @@ You will be transferred to a web page with your schedule presented in a table fo
 ## Reference
 [НБУ Индивидуален график](https://student.nbu.bg/schedule/IndGrafik.aspx)
 
-# Task 3
+# Task 3 - Checking Individual Exam Session Schedule
 ## Summary
 We are going to describe how a NBU student can check his/her individual exam session schedule according to the courses s/he enrolled in.
 
