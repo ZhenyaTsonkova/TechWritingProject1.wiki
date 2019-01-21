@@ -1,3 +1,5 @@
+![Info-graphic for main principles of technical writing](https://github.com/ZhenyaTsonkova/TechWritingProject1/blob/master/1548053627.jpg)
+
 Principle #1: Decide whom are your writing for!
 Principle #2: Decide on the information needs of your user
 
